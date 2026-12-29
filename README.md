@@ -10,7 +10,7 @@
 
 **Transforming data into meaningful insights.**
 
-[🌐 Live Demo](https://metric-flow-dashboard.vercel.app/) · [👨‍💻 Developer](https://github.com/Karthi8822-glitch)
+[🌐 Live Demo](https://metric-flow-dashboard.vercel.app/) · 
 
 </div>
 
